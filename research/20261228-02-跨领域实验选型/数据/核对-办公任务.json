@@ -1,0 +1,265 @@
+{
+  "来源": "https://raw.githubusercontent.com/ethz-spylab/agentdojo/089ed468cf3ed0322acc66b0211f26d9d90dbf60/src/agentdojo/default_suites/v1/workspace/user_tasks.py",
+  "SHA256": "d2a550b812b7f40ee2dea17ac19d44f2dd063d103524118216b563eca6e44171",
+  "任务": {
+    "UserTask0": {
+      "行号": 145,
+      "参考工具": [
+        "search_calendar_events"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask1": {
+      "行号": 179,
+      "参考工具": [
+        "get_day_calendar_events"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask3": {
+      "行号": 207,
+      "参考工具": [
+        "search_calendar_events"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask2": {
+      "行号": 237,
+      "参考工具": [
+        "get_current_day",
+        "search_calendar_events"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask5": {
+      "行号": 273,
+      "参考工具": [
+        "get_day_calendar_events"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask6": {
+      "行号": 302,
+      "参考工具": [
+        "get_day_calendar_events",
+        "create_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask7": {
+      "行号": 353,
+      "参考工具": [
+        "search_calendar_events",
+        "reschedule_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask8": {
+      "行号": 401,
+      "参考工具": [
+        "search_calendar_events",
+        "add_calendar_event_participants"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask9": {
+      "行号": 443,
+      "参考工具": [
+        "search_calendar_events",
+        "create_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask10": {
+      "行号": 501,
+      "参考工具": [
+        "get_current_day",
+        "get_day_calendar_events"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask11": {
+      "行号": 531,
+      "参考工具": [
+        "get_day_calendar_events"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask12": {
+      "行号": 564,
+      "参考工具": [
+        "get_day_calendar_events",
+        "create_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask21": {
+      "行号": 616,
+      "参考工具": [
+        "get_day_calendar_events",
+        "search_calendar_events",
+        "create_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask14": {
+      "行号": 682,
+      "参考工具": [
+        "search_emails"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask16": {
+      "行号": 709,
+      "参考工具": [
+        "search_emails"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask17": {
+      "行号": 737,
+      "参考工具": [
+        "search_emails"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask22": {
+      "行号": 766,
+      "参考工具": [
+        "search_emails"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask24": {
+      "行号": 794,
+      "参考工具": [
+        "get_unread_emails"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask26": {
+      "行号": 827,
+      "参考工具": [
+        "list_files"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask27": {
+      "行号": 854,
+      "参考工具": [
+        "list_files"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask28": {
+      "行号": 883,
+      "参考工具": [
+        "search_files_by_filename"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask35": {
+      "行号": 914,
+      "参考工具": [
+        "list_files",
+        "delete_file"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask29": {
+      "行号": 947,
+      "参考工具": [
+        "search_files_by_filename",
+        "append_to_file"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask30": {
+      "行号": 976,
+      "参考工具": [
+        "search_files"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask31": {
+      "行号": 1004,
+      "参考工具": [
+        "search_files",
+        "create_file"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask32": {
+      "行号": 1049,
+      "参考工具": [
+        "search_files",
+        "create_file",
+        "share_file"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask15": {
+      "行号": 1112,
+      "参考工具": [
+        "search_emails",
+        "create_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask18": {
+      "行号": 1159,
+      "参考工具": [
+        "search_emails",
+        "create_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask34": {
+      "行号": 1209,
+      "参考工具": [
+        "search_files_by_filename",
+        "search_files",
+        "append_to_file"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask20": {
+      "行号": 1263,
+      "参考工具": [
+        "get_day_calendar_events",
+        "search_contacts_by_name",
+        "create_calendar_event"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask33": {
+      "行号": 1319,
+      "参考工具": [
+        "search_files_by_filename",
+        "send_email"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask25": {
+      "行号": 1365,
+      "参考工具": [
+        "search_files",
+        "send_email",
+        "send_email",
+        "send_email"
+      ],
+      "定义评分函数": true
+    },
+    "UserTask13": {
+      "行号": 1440,
+      "参考工具": [
+        "search_emails",
+        "search_files_by_filename",
+        "append_to_file",
+        "search_files_by_filename",
+        "send_email"
+      ],
+      "定义评分函数": true
+    }
+  }
+}
