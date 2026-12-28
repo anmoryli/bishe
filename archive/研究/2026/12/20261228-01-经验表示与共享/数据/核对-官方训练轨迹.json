@@ -1,0 +1,126 @@
+{
+  "数据包": {
+    "0.2.2/seq2seq_data": "6f6159a668648443c29151053dd3ec05b51123a44f3f4ace019a5d699fe10b06",
+    "0.2.2/json_2.1.1_json": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc",
+    "0.4.2/json_2.1.3_tw-pddl": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf"
+  },
+  "训练轨迹": {
+    "1": {
+      "记录数": 790,
+      "唯一来源": 790,
+      "已关联来源": 790,
+      "已关联": 790,
+      "可解标记": 790,
+      "有参考动作": 790,
+      "动作序列完全相同": 0
+    },
+    "2": {
+      "记录数": 308,
+      "唯一来源": 308,
+      "已关联来源": 308,
+      "已关联": 308,
+      "可解标记": 308,
+      "有参考动作": 308,
+      "动作序列完全相同": 0
+    },
+    "3": {
+      "记录数": 650,
+      "唯一来源": 650,
+      "已关联来源": 650,
+      "已关联": 650,
+      "可解标记": 650,
+      "有参考动作": 650,
+      "动作序列完全相同": 0,
+      "clean": 626,
+      "clean前一步为移动": 626
+    },
+    "4": {
+      "记录数": 459,
+      "唯一来源": 459,
+      "已关联来源": 459,
+      "已关联": 459,
+      "可解标记": 459,
+      "有参考动作": 459,
+      "动作序列完全相同": 0,
+      "heat": 423,
+      "heat前一步为移动": 423
+    },
+    "5": {
+      "记录数": 533,
+      "唯一来源": 533,
+      "已关联来源": 533,
+      "已关联": 533,
+      "可解标记": 533,
+      "有参考动作": 533,
+      "动作序列完全相同": 0,
+      "cool": 484,
+      "cool前一步为移动": 484
+    },
+    "6": {
+      "记录数": 813,
+      "唯一来源": 813,
+      "已关联来源": 813,
+      "已关联": 813,
+      "可解标记": 813,
+      "有参考动作": 813,
+      "动作序列完全相同": 0
+    }
+  },
+  "样例": {
+    "来源": "pick_clean_then_place_in_recep-Bowl-None-Fridge-21/trial_T20190909_014336_206275",
+    "目标": "put a clean bowl in fridge.",
+    "参数": {
+      "mrecep_target": "",
+      "object_sliced": false,
+      "object_target": "Bowl",
+      "parent_target": "Fridge",
+      "toggle_target": ""
+    },
+    "高层计划": [
+      "GotoLocation",
+      "PickupObject",
+      "GotoLocation",
+      "CleanObject",
+      "GotoLocation",
+      "PutObject",
+      "NoOp"
+    ],
+    "文本训练动作": [
+      "look",
+      "go to sinkbasin 1",
+      "go to fridge 1",
+      "open fridge 1",
+      "close fridge 1",
+      "go to sidetable 1",
+      "take bowl 2 from sidetable 1",
+      "go to sinkbasin 1",
+      "clean bowl 2 with sinkbasin 1",
+      "go to fridge 1",
+      "open fridge 1",
+      "put bowl 2 in/on fridge 1",
+      "close fridge 1"
+    ],
+    "参考动作": [
+      "go to sidetable 1",
+      "take bowl 2 from sidetable 1",
+      "go to sinkbasin 1",
+      "clean bowl 2 with sinkbasin 1",
+      "go to fridge 1",
+      "open fridge 1",
+      "move bowl 2 to fridge 1"
+    ],
+    "游戏字段": [
+      "pddl_domain",
+      "grammar",
+      "pddl_problem",
+      "solvable",
+      "walkthrough"
+    ],
+    "训练步骤字段": [
+      "step_id",
+      "obs",
+      "action"
+    ],
+    "观察包含历史分隔符": true
+  }
+}
